@@ -6,6 +6,12 @@
 
 <img width="1460" src="https://github.com/user-attachments/assets/bc412ece-2fb6-4366-baf1-6ba1cccf9cde" />
 
+
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31r6vzxrojwwdhipswcd25nj2jjy&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31r6vzxrojwwdhipswcd25nj2jjy&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=c62445&bar_color_cover=false">
+  </a>
+</p>
 <!--
 **Aptx-sgh/Aptx-sgh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

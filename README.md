@@ -3,7 +3,7 @@
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=Aptx-sgh.visitor-badge&left_text=%20%20%F0%9F%8E%83%F0%9F%8D%81&left_color=%23596e6e&right_color=%23d6af95&logo=netlify&height=21)
 
 
-<p align="centre"><img width="1460" src="https://github.com/user-attachments/assets/bc412ece-2fb6-4366-baf1-6ba1cccf9cde" /></p>
+<p align="centre"><img width="1460" src="https://github.com/user-attachments/assets/bc412ece-2fb6-4366-baf1-6ba1cccf9cde" />𝔖</p>
 
 
 

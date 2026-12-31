@@ -3,15 +3,39 @@
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=Aptx-sgh.visitor-badge&left_text=%20%20%F0%9F%8E%83%F0%9F%8D%81&left_color=%23596e6e&right_color=%23d6af95&height=21)
 
 
-<p align="centre"><img width="1330" src="https://github.com/user-attachments/assets/bc412ece-2fb6-4366-baf1-6ba1cccf9cde" /></p>
+<p align="right"><img width="700" src="https://github.com/user-attachments/assets/bc412ece-2fb6-4366-baf1-6ba1cccf9cde" /></p>
 
+<p align="left">
+  
+<table>
+  <tr>
+    <td>
+        <h1>𝑰𝑵𝑭𝑶</h1>
+<p>calls : 𝟏𝟑𝐬 \ 𝓫𝓾𝓽𝓽 \ Ape \ cb21</p>
+<img width="200" height="1" scr="https://placeholder.com+">
 
+</td>
+    <td>
+<h3>𝑇𝑜𝑟𝑜 </h3>
+      <h3> ㅤㅤㅤ𝑅𝑜𝑠𝑠𝑜 </h3>
+           <h3>ㅤㅤㅤㅤㅤㅤㅤ𝑏𝑜𝑦</h3>
+<p><img width="81" src="https://github.com/user-attachments/assets/95f21035-65b1-41bb-a58b-fe9c4c467adc" /></p>
+    </td>
+  </tr>
+</table>
+
+</p>
 
 <p align="right">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31r6vzxrojwwdhipswcd25nj2jjy&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=515967&bar_color_cover=false">
   </a>
 </p>
+
+
+
+
+
 <!--
 **Aptx-sgh/Aptx-sgh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

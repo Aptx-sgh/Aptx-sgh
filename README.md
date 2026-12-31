@@ -18,9 +18,9 @@
 <details>
   <summary>personality types!</summary>
   <br>Istp ✦ VFLE ✦ sp/sx 8w7 853 ִֶָ
-      <br>3 𓂃 ࣪˖ Choleric-Phleg ✦ RLUEN ✦ /S/L[E]<br>
-               Ti>Se>Ni>Fe ˊ ꒱꒱
-  <br> 45-Openness ✦ 65-Conscientiousness ✦ 35-Extraversion ✦ 20-Agreeableness ✦ 30-Neuroticism<br>
+      <br> 𓂃 ࣪˖ Choleric-Phleg ✦ RLUEN ✦ /S/L[E]<br>
+               𓈒◟ ͜ Ti>Se>Ni>Fe ˊ ꒱꒱
+  <br> 𓈒◟ ͜ ̣̣̥ᣟ݂ 45-Openness ✦ 65-Conscientiousness <br>✦ 35-Extraversion ✦ 20-Agreeableness ✦ 30-Neuroticism<br>
           .。 SLE ✦ Chaotic Neutral ✦ Dismissive Attachment ✦ IT(S) ✦ /M/OhW[D]es
 </details>
 <img width="200" height="1" scr="https://placeholder.com+">
@@ -30,7 +30,7 @@
 <h5>𝑇𝑜𝑟𝑜 </h5>
       <h5> ㅤㅤㅤ𝑅𝑜𝑠𝑠𝑜 </h5>
            <h5>ㅤㅤㅤㅤㅤㅤㅤ𝑏𝑜𝑦</h5>
-<p><img width="100" src="https://github.com/user-attachments/assets/95f21035-65b1-41bb-a58b-fe9c4c467adc" /></p>
+<p><img width="150" src="https://github.com/user-attachments/assets/95f21035-65b1-41bb-a58b-fe9c4c467adc" /></p>
     </td>
   </tr>
 </table>

@@ -11,15 +11,26 @@
   <tr>
     <td>
         <h1>𝑰𝑵𝑭𝑶</h1>
-<p>calls : 𝟏𝟑𝐬 \ 𝓫𝓾𝓽𝓽 \ Ape \ cb21</p>
+<p>calls : 𝟏𝟑𝐬 ノ  𝓫𝓾𝓽𝓽  ノ  beo .etc.</p>
+      <p>best: mv3 ᩣ op81 ᩣ lan xicheng</p>
+      <p>>boat: 𝟑𝟏𝟔 ᩣ 814 ᩣ 446(nr6) ᩣ</p>
+      <p>363 ᩣ 1287 ᩣ hualian ᩣ fengqing</p>
+<details>
+  <summary>personality types!</summary>
+  <br>Istp ✦ VFLE ✦ sp/sx 8w7 853 ִֶָ
+      <br>3 𓂃 ࣪˖ Choleric-Phleg ✦ RLUEN ✦ /S/L[E]<br>
+               Ti>Se>Ni>Fe ˊ ꒱꒱
+  <br> 45-Openness ✦ 65-Conscientiousness ✦ 35-Extraversion ✦ 20-Agreeableness ✦ 30-Neuroticism<br>
+          .。 SLE ✦ Chaotic Neutral ✦ Dismissive Attachment ✦ IT(S) ✦ /M/OhW[D]es
+</details>
 <img width="200" height="1" scr="https://placeholder.com+">
 
 </td>
     <td>
-<h3>𝑇𝑜𝑟𝑜 </h3>
-      <h3> ㅤㅤㅤ𝑅𝑜𝑠𝑠𝑜 </h3>
-           <h3>ㅤㅤㅤㅤㅤㅤㅤ𝑏𝑜𝑦</h3>
-<p><img width="81" src="https://github.com/user-attachments/assets/95f21035-65b1-41bb-a58b-fe9c4c467adc" /></p>
+<h5>𝑇𝑜𝑟𝑜 </h5>
+      <h5> ㅤㅤㅤ𝑅𝑜𝑠𝑠𝑜 </h5>
+           <h5>ㅤㅤㅤㅤㅤㅤㅤ𝑏𝑜𝑦</h5>
+<p><img width="100" src="https://github.com/user-attachments/assets/95f21035-65b1-41bb-a58b-fe9c4c467adc" /></p>
     </td>
   </tr>
 </table>

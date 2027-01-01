@@ -12,10 +12,10 @@
   <tr>
     <td>
         <h1>𝑰𝑵𝑭𝑶</h1>
-<p>calls : 𝟏𝟑𝐬 ノ  𝓫𝓾𝓽𝓽  ノ  beo .etc.</p>
-      <p>best: mv3 ᩣ op81 ᩣ lan xicheng</p>
-      <p>>boat: 𝟑𝟏𝟔 ᩣ 814 ᩣ 446(nr6) ᩣ</p>
-      <p>363 ᩣ 1287 ᩣ hualian ᩣ fengqing</p>
+<p>𝚌𝚊𝚕𝚕𝚜 : 13𝚜ㅤノㅤ𝓫𝓾𝓽𝓽ㅤノㅤ𝚋𝚎𝚘  ㅤㅤㅤ.e𝚝𝚌.</p>
+<p>𝚋𝚎𝚜𝚝: 𝚖v3 ᩣ op81 ᩣ l𝚊n xi𝚌𝚑𝚎𝚗𝚐</p>
+<p>>𝚋oat: 𝟑𝟏𝟔 ᩣ 814/481 ᩣ 446(nr6) ᩣ</p>
+<p>363 ᩣ 1287 ᩣ hua𝚕ian ᩣ fengqing</p>
 <details>
   <summary>personality types!</summary>
   <br>Istp ✦ VFLE ✦ sp/sx 8w7 853 ִֶָ

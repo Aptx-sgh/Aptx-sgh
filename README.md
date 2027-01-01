@@ -11,9 +11,12 @@
 <table>
   <tr>
     <td>
-        <h1>𝑰𝑵𝑭𝑶</h1>
+        <h1>𝑰𝑵𝑭𝑶 ㅤ ⋅˚₊‧ ଳ⋆.࿔*:･</h1>
 <p>𝚌𝚊𝚕𝚕𝚜 : 𝟷𝟹𝚜ㅤノㅤ𝓫𝓾𝓽𝓽ㅤノㅤ𝚋𝚎𝚘  ㅤㅤ༺ㅤ.e𝚝𝚌.</p>
-<p>✧ 𝚋𝚎𝚜𝚝: 𝚖𝚟𝟹 ㅤ 𝚘𝚙𝟾𝟷 ㅤ 𝚕𝚊𝚗 𝚡𝚒𝚌𝚑𝚎𝚗𝚐</p>
+<details>
+ <summary>✧ 𝚋𝚎𝚜𝚝:</summary>
+  𝙲𝚑𝚊𝚛𝚊𝚌: 𝚖𝚟𝟹 ㅤ 𝚘𝚙𝟾𝟷 ㅤ 𝙻𝚊𝚗 𝚇𝚒𝚌𝚑𝚎𝚗𝚐<br>ㅤ𝚗𝚛𝟼 ㅤ 𝚌𝚕𝟷𝟼 ㅤ 𝚕𝚗𝟺 ㅤ 𝚄𝚣𝚞𝚒 𝚃𝚎𝚗𝚐𝚎𝚗<br> ㅤ 𝚂𝚎𝚗𝚓𝚞𝚛𝚘 𝚁𝚎𝚗𝚐𝚘𝚔𝚞<br>ㅤㅤㅤ𝚆𝚒𝚕𝚕 𝚂𝚖𝚒𝚝𝚑 ㅤ 𝙼𝚊𝚌𝚔𝚕𝚒𝚗 𝙲𝚎𝚕𝚎𝚋𝚛𝚒𝚗𝚒<br>𝙼𝚞 𝚀𝚒𝚗𝚐𝚏𝚊𝚗𝚐
+</details>
 <p>>𝚋𝚘𝚊𝚝: 𝟑𝟏𝟔 ㅤ 𝟾𝟷𝟺/𝟺𝟾𝟷 ㅤ 𝟺𝟺𝟼(𝚗𝚛𝟼) ㅤ</p>
 <p>𝟹𝟼𝟹 ㅤ 𝟷𝟸𝟾𝟽 ㅤ 𝚑𝚞𝚊𝚕𝚒𝚊𝚗 ㅤ 𝚏𝚎𝚗𝚐𝚚𝚒𝚗𝚐</p>
 <details>
@@ -43,7 +46,6 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31r6vzxrojwwdhipswcd25nj2jjy&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=515967&bar_color_cover=false">
   </a>
 </p>
-
 
 
 

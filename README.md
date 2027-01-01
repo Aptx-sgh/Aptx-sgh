@@ -28,10 +28,10 @@
 
 </td>
     <td>
-<h5>𝑇𝑜𝑟𝑜 </h5>
+<h6>𝑇𝑜𝑟𝑜 </h6>
       <h5> ㅤㅤㅤ𝑅𝑜𝑠𝑠𝑜 </h5>
-           <h5>ㅤㅤㅤㅤㅤㅤㅤ𝑏𝑜𝑦</h5>
-<p><img width="150" src="https://github.com/user-attachments/assets/95f21035-65b1-41bb-a58b-fe9c4c467adc" /></p>
+           <h6>ㅤㅤㅤㅤㅤㅤㅤ𝑏𝑜𝑦</h6>
+<p><img width="166" src="https://github.com/user-attachments/assets/200d36c8-4ed4-413a-a693-c932f0668d75" /></p>
     </td>
   </tr>
 </table>
@@ -43,7 +43,6 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31r6vzxrojwwdhipswcd25nj2jjy&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=515967&bar_color_cover=false">
   </a>
 </p>
-
 
 
 

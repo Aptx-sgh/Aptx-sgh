@@ -29,7 +29,7 @@
 </td>
     <td>
 <h6>𝑇𝑜𝑟𝑜 </h6>
-      <h5> ㅤㅤㅤ𝑅𝑜𝑠𝑠𝑜 </h5>
+      <h4> ㅤㅤㅤ𝑅𝑜𝑠𝑠𝑜 </h4>
            <h6>ㅤㅤㅤㅤㅤㅤㅤ𝑏𝑜𝑦</h6>
 <p><img width="166" src="https://github.com/user-attachments/assets/200d36c8-4ed4-413a-a693-c932f0668d75" /></p>
     </td>

@@ -12,17 +12,17 @@
   <tr>
     <td>
         <h1>𝑰𝑵𝑭𝑶</h1>
-<p>𝚌𝚊𝚕𝚕𝚜 : 13𝚜ㅤノㅤ𝓫𝓾𝓽𝓽ㅤノㅤ𝚋𝚎𝚘  ㅤㅤㅤ.e𝚝𝚌.</p>
-<p>𝚋𝚎𝚜𝚝: 𝚖v3 ᩣ op81 ᩣ l𝚊n xi𝚌𝚑𝚎𝚗𝚐</p>
-<p>>𝚋oat: 𝟑𝟏𝟔 ᩣ 814/481 ᩣ 446(nr6) ᩣ</p>
-<p>363 ᩣ 1287 ᩣ hua𝚕ian ᩣ fengqing</p>
+<p>𝚌𝚊𝚕𝚕𝚜 : 𝟷𝟹𝚜ㅤノㅤ𝓫𝓾𝓽𝓽ㅤノㅤ𝚋𝚎𝚘  ㅤㅤ༺ㅤ.e𝚝𝚌.</p>
+<p>✧ 𝚋𝚎𝚜𝚝: 𝚖𝚟𝟹 ㅤ 𝚘𝚙𝟾𝟷 ㅤ 𝚕𝚊𝚗 𝚡𝚒𝚌𝚑𝚎𝚗𝚐</p>
+<p>>𝚋𝚘𝚊𝚝: 𝟑𝟏𝟔 ㅤ 𝟾𝟷𝟺/𝟺𝟾𝟷 ㅤ 𝟺𝟺𝟼(𝚗𝚛𝟼) ㅤ</p>
+<p>𝟹𝟼𝟹 ㅤ 𝟷𝟸𝟾𝟽 ㅤ 𝚑𝚞𝚊𝚕𝚒𝚊𝚗 ㅤ 𝚏𝚎𝚗𝚐𝚚𝚒𝚗𝚐</p>
 <details>
-  <summary>personality types!</summary>
-  <br>Istp ✦ VFLE ✦ sp/sx 8w7 853 ִֶָ
-      <br> 𓂃 ࣪˖ Choleric-Phleg ✦ RLUEN ✦ /S/L[E]<br>
-               𓈒◟ ͜ Ti>Se>Ni>Fe ˊ ꒱꒱
-  <br> 𓈒◟ ͜ ̣̣̥ᣟ݂ 45-Openness ✦ 65-Conscientiousness <br>✦ 35-Extraversion ✦ 20-Agreeableness ✦ 30-Neuroticism<br>
-          .。 SLE ✦ Chaotic Neutral ✦ Dismissive Attachment ✦ IT(S) ✦ /M/OhW[D]es
+  <summary>𝙿𝚎𝚛𝚜𝚘𝚗𝚊𝚕𝚒𝚝𝚢 𝚃𝚢𝚙𝚎𝚜! ✧</summary>
+  <br>𝙸𝚜𝚝𝚙 ✦ 𝚅𝙵𝙻𝙴 ✦ 𝚜𝚙/𝚜𝚡 𝟾𝚠𝟽  𝟾𝟻𝟹 ㅤ ִֶָ
+      <br> 𓂃 ࣪˖ 𝙲𝟺𝟻-𝙾𝚙𝚎𝚗𝚗𝚎𝚜𝚜𝚑𝚘𝚕𝚎𝚛𝚒𝚌-𝙿𝚑𝚕𝚎𝚐 ✦ 𝚁𝙻𝚄𝙴𝙽 ✦ /𝚂/𝙻[𝙴]<br>
+               𓈒◟ ͜ 𝚃𝚒>𝚂𝚎>𝙽𝚒>𝙵𝚎 ˊ ꒱꒱
+  <br> 𓈒◟ ͜ ̣̣̥ᣟ݂ 𝟺𝟻-𝙾𝚙𝚎𝚗𝚗𝚎𝚜𝚜 ✦ 𝟼𝟻-𝙲𝚘𝚗𝚜𝚌𝚒𝚎𝚗𝚝𝚒𝚘𝚞𝚜𝚗𝚎𝚜𝚜 <br>✦ 𝟹𝟻-𝙴𝚡𝚝𝚛𝚊𝚟𝚎𝚛𝚜𝚒𝚘𝚗 ✦ 𝟸𝟶-𝙰𝚐𝚛𝚎𝚎𝚊𝚋𝚕𝚎𝚗𝚎𝚜𝚜 ✦ 𝟹𝟶-𝙽𝚎𝚞𝚛𝚘𝚝𝚒𝚌𝚒𝚜𝚖<br>
+          .。 𝚂𝙻𝙴 ✦ 𝙲𝚑𝚊𝚘𝚝𝚒𝚌 𝙽𝚎𝚞𝚝𝚛𝚊𝚕 ✦ 𝙳𝚒𝚜𝚖𝚒𝚜𝚜𝚒𝚟𝚎 𝙰𝚝𝚝𝚊𝚌𝚑𝚖𝚎𝚗𝚝 <br>✦ 𝙸𝚃(𝚂) ✦ /𝙼/𝙾𝚑𝚆[𝙳]𝚎𝚜
 </details>
 <img width="200" height="1" scr="https://placeholder.com+">
 
